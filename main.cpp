@@ -13,23 +13,6 @@ void absolute_diff() {
     (void)diff;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
-void parity_count() {
-    int evens = 0, odds = 0;
-    for (int i = 1; i <= 20; ++i) {
-        if (i % 2 == 0) evens += 1; else odds += 1;
-    }
-    (void)evens;
-    (void)odds;
-}
-
 void shift_right() {
     unsigned int n = 256u;
     unsigned int shifted = n >> 3;
@@ -37,16 +20,18 @@ void shift_right() {
 }
 
 extern "C" int mellow_spruce();
-extern "C" void bright_haven();
-extern "C" void misty_haven();
+extern "C" void serene_delta();
+extern "C" void bright_beacon();
+extern "C" void hidden_cove();
+extern "C" void quiet_spruce();
 
 int main() {
     square_value();
     absolute_diff();
-    pick_max();
-    parity_count();
     shift_right();
-    bright_haven();
-    misty_haven();
+    serene_delta();
+    bright_beacon();
+    hidden_cove();
+    quiet_spruce();
     return mellow_spruce();
 }
