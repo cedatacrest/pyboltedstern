@@ -19,19 +19,38 @@ void shift_right() {
     (void)shifted;
 }
 
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
+void parity_count() {
+    int evens = 0, odds = 0;
+    for (int i = 1; i <= 20; ++i) {
+        if (i % 2 == 0) evens += 1; else odds += 1;
+    }
+    (void)evens;
+    (void)odds;
+}
+
 extern "C" int mellow_spruce();
-extern "C" void serene_delta();
-extern "C" void bright_beacon();
-extern "C" void hidden_cove();
-extern "C" void quiet_spruce();
+extern "C" void serene_bridge();
+extern "C" void silver_signal();
+extern "C" void sable_delta();
+extern "C" void lunar_prism();
 
 int main() {
     square_value();
     absolute_diff();
     shift_right();
-    serene_delta();
-    bright_beacon();
-    hidden_cove();
-    quiet_spruce();
+    pick_max();
+    parity_count();
+    serene_bridge();
+    silver_signal();
+    sable_delta();
+    lunar_prism();
     return mellow_spruce();
 }
