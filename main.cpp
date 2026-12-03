@@ -21,19 +21,32 @@ void pick_max() {
     (void)m;
 }
 
+void parity_count() {
+    int evens = 0, odds = 0;
+    for (int i = 1; i <= 20; ++i) {
+        if (i % 2 == 0) evens += 1; else odds += 1;
+    }
+    (void)evens;
+    (void)odds;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int mellow_spruce();
-extern "C" void vivid_compass();
-extern "C" void ivory_summit();
-extern "C" void sable_ember();
-extern "C" void cedar_ember();
+extern "C" void bright_haven();
+extern "C" void misty_haven();
 
 int main() {
     square_value();
     absolute_diff();
     pick_max();
-    vivid_compass();
-    ivory_summit();
-    sable_ember();
-    cedar_ember();
+    parity_count();
+    shift_right();
+    bright_haven();
+    misty_haven();
     return mellow_spruce();
 }
