@@ -36,11 +36,23 @@ void parity_count() {
     (void)odds;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int mellow_spruce();
-extern "C" void serene_bridge();
-extern "C" void silver_signal();
-extern "C" void sable_delta();
-extern "C" void lunar_prism();
+extern "C" void frost_marble();
+extern "C" void lunar_compass();
+extern "C" void placid_ember();
+extern "C" void silver_boulder();
 
 int main() {
     square_value();
@@ -48,9 +60,11 @@ int main() {
     shift_right();
     pick_max();
     parity_count();
-    serene_bridge();
-    silver_signal();
-    sable_delta();
-    lunar_prism();
+    triangular_number();
+    product_range();
+    frost_marble();
+    lunar_compass();
+    placid_ember();
+    silver_boulder();
     return mellow_spruce();
 }
